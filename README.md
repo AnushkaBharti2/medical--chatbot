@@ -10,6 +10,7 @@ An intelligent medical chatbot built using **Machine Learning + NLP + Full-Stack
   <img src="https://img.shields.io/badge/Backend-Python%20%7C%20Flask-0D9488?style=for-the-badge&logo=flask&logoColor=white" alt="Python Flask"/>
   <img src="https://img.shields.io/badge/ML-Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
 </p></div>
+
 🩺 01. Project Overview
 
 The AI Medical Chatbot is a full-stack, machine-learning-based application that accepts user-reported symptoms, processes the input through a trained classification model, and returns a predicted possible disease along with relevant basic health information.
@@ -50,7 +51,9 @@ Provides an interactive web interface for submitting symptoms and viewing result
 Separates the frontend, backend, and serialized model artifacts.
 </td>
 </tr>
-</table>🏗️ 04. System Architecture
+</table>
+🏗️ 04. System Architecture
+
 The application follows a client-server architecture. The React frontend handles user interaction, while the Flask backend receives requests and runs model inference.
 ```mermaid
 flowchart TB
